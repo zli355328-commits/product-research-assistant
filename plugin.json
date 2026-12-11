@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "product-research-assistant",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "多轮澄清购物需求，研究任意商品品类并生成可核验的搜索条件。",
   "license": "MIT"
 }
